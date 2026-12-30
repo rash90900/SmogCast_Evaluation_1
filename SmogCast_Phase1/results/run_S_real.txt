@@ -1,0 +1,11 @@
+threads 4
+serial_runs 0.075000 0.075000 0.075000 
+openmp_runs 0.060000 0.048000 0.047000 
+serial_min 0.0749998
+openmp_min 0.0469999
+speedup 1.59574
+efficiency 0.398936
+match MATCH
+stencil_percent 97.3335
+rest_percent 2.66648
+amdahl_speedup 3.70372
